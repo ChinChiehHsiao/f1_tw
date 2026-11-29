@@ -1,12 +1,12 @@
 {
-  "updated": "2026-11-28T22:15:45.987765+00:00",
+  "updated": "2026-11-29T22:18:00.168967+00:00",
   "source": "https://piceltaott-elta.cdn.hinet.net/production/json/program_list/sports_live_program_list.json",
   "scraped": true,
   "channels": {
     "FirstPractice": "體育MAX5台",
     "SecondPractice": "體育MAX5台",
     "ThirdPractice": "體育MAX5台",
-    "Qualifying": "體育2台",
+    "Qualifying": "體育4台",
     "Race": "體育3台"
   },
   "sessions": {
@@ -14,9 +14,9 @@
       "channel_number": 544,
       "channel_name": "體育MAX5台",
       "is_max": true,
-      "event": "卡達站",
-      "desc": "卡達站 第1節自由練習 (英文解說原音) LIVE",
-      "start_time": 1795785300,
+      "event": "阿布達比站",
+      "desc": "阿布達比站 第1節自由練習 (英文解說原音) LIVE",
+      "start_time": 1796375700,
       "is_original": true,
       "is_kids": false
     },
@@ -24,9 +24,9 @@
       "channel_number": 544,
       "channel_name": "體育MAX5台",
       "is_max": true,
-      "event": "卡達站",
-      "desc": "卡達站 第2節自由練習 (英文解說原音) LIVE",
-      "start_time": 1795797900,
+      "event": "阿布達比站",
+      "desc": "阿布達比站 第2節自由練習 (英文解說原音) LIVE",
+      "start_time": 1796388300,
       "is_original": true,
       "is_kids": false
     },
@@ -34,19 +34,19 @@
       "channel_number": 544,
       "channel_name": "體育MAX5台",
       "is_max": true,
-      "event": "卡達站",
-      "desc": "卡達站 第3節自由練習 (英文解說原音) LIVE",
-      "start_time": 1795875300,
+      "event": "阿布達比站",
+      "desc": "阿布達比站 第3節自由練習 (英文解說原音) LIVE",
+      "start_time": 1796465700,
       "is_original": true,
       "is_kids": false
     },
     "Qualifying": {
-      "channel_number": 105,
-      "channel_name": "體育2台",
+      "channel_number": 115,
+      "channel_name": "體育4台",
       "is_max": false,
-      "event": "卡達站",
-      "desc": "卡達站 排位賽 LIVE",
-      "start_time": 1795887900,
+      "event": "阿布達比站",
+      "desc": "阿布達比站 排位賽 LIVE",
+      "start_time": 1796478300,
       "is_original": false,
       "is_kids": false
     },
@@ -54,9 +54,9 @@
       "channel_number": 110,
       "channel_name": "體育3台",
       "is_max": false,
-      "event": "卡達站",
-      "desc": "卡達站 正賽 LIVE",
-      "start_time": 1795966200,
+      "event": "阿布達比站",
+      "desc": "阿布達比站 正賽 LIVE",
+      "start_time": 1796560200,
       "is_original": false,
       "is_kids": false
     }
